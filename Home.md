@@ -35,9 +35,13 @@ acrónimo.
 dicha revista. La información para cada artículo debe mostrarse como sigue:
 
 _- - - - - - - - - - - - - - -_
+
 _Title: Texto correspondiente al título (Año publicación)_
+
 _Abstract: Texto correspondiente al resumen_
+
 _Section number: Número entero indicando el número de secciones_
+
 _Sections: (El listado de las diferentes secciones)_
 
 9. Tratar de agrupar los artículos que se refieran a la misma enfermedad o a la misma
@@ -53,11 +57,15 @@ uno debe decidir qué algoritmo diseña para realizarlo.
 Los diferentes grupos resultantes se deben mostrar así:
 
 _Cluster 1_
+
 _4453495 - The expanding syndrome of amyotrophic lateral sclerosis:_
+
 _a clinical and molecular odyssey_
+
 _4443026 - Miro1 deficiency in amyotrophic lateral sclerosis_
+
 _Cluster..._
-_2_
+
 
 ## Ejemplos de acrónimos y sus formas expandidas:
 1. HSF <-> Heat shock transcription factor
