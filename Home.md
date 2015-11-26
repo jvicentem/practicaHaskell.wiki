@@ -44,7 +44,7 @@ _Section number: Número entero indicando el número de secciones_
 
 _Sections: (El listado de las diferentes secciones)_
 
-9. Tratar de agrupar los artículos que se refieran a la misma enfermedad o a la misma
+9 . Tratar de agrupar los artículos que se refieran a la misma enfermedad o a la misma
 temática. Dado que una agrupación real es subjetiva y puede variar dependiendo de quién
 la haga (diferentes personas leyendo los mismos artículos podrían agruparlos en grupos
 distintos), cada alumno establecerá los criterios que le parezcan más convenientes para
